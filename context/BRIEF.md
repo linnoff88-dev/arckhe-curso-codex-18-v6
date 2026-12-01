@@ -6,8 +6,8 @@
 3. `~/.claude/skills/formato-curso-v6/references/V6-DESIGN.md` (visuais com markup pronto)
 4. `~/.claude/skills/formato-curso-v6/references/CHECKLIST-V6.md` (a rubrica que o script mede)
 5. **Aula-modelo aprovada (10/10):** `~/.claude/skills/formato-curso-v6/examples/aula-1-oswork.html`. Copie a estrutura e o tom (nêo o conteúdo). Molde vazio: `~/.claude/skills/formato-curso-v6/assets/aula-template.html`.
-6. **Currículo deste curso:** `~/projetos/curso-codex-18-v6/context/curriculo.md` (aluno, profissões, promessa, tipo e gancho de cada aula).
-7. **Perfil/termos:** `~/projetos/curso-codex-18-v6/curso.json` (`perfil: tecnico` + `termos`). Todo termo da lista-sentinela (terminal, plugin, Git, branch, login, API, script, servidor, arquivo de configuraçêo, instalar, download…) e de `termos` que aparecer na aula precisa de `.gterm` na própria aula (1ª vez). Use a MESMA `data-def` do termo em todas as aulas — definições padrêo abaixo.
+6. **Currículo deste curso:** `~/projetos/arckhe-curso-codex-18-v6/context/curriculo.md` (aluno, profissões, promessa, tipo e gancho de cada aula).
+7. **Perfil/termos:** `~/projetos/arckhe-curso-codex-18-v6/curso.json` (`perfil: tecnico` + `termos`). Todo termo da lista-sentinela (terminal, plugin, Git, branch, login, API, script, servidor, arquivo de configuraçêo, instalar, download…) e de `termos` que aparecer na aula precisa de `.gterm` na própria aula (1ª vez). Use a MESMA `data-def` do termo em todas as aulas — definições padrêo abaixo.
 
 ## Conteúdo de origem (fatos reais; nêo invente)
 - **Fatos e comandos permitidos:** tabela FATOS em `~/projetos/curso-codex-18/context/SPEC.md` (Codex 0.159.2 conferido). Nenhum outro comando, flag ou número.
@@ -45,7 +45,7 @@ Alterne entre `data-ex="consultora"` — **Paula, 45, consultora de RH**, pasta 
 (Precisou de outro termo da sentinela? Defina em ≤2 frases concretas e avise no relatório.)
 
 ## Cena da aula
-`figure.cena` aponta para `assets/img/aula-N.webp` (sendo gerada agora). A descriçêo de cada cena está em `~/projetos/curso-codex-18-v6/context/cenas.tsv` — escreva o `alt` em português descrevendo essa cena e o que ela ensina. Se a imagem ainda nêo existir na sua cópia, crie um placeholder WebP 1280×720 só na cópia (o auditor mede o peso) e siga.
+`figure.cena` aponta para `assets/img/aula-N.webp` (sendo gerada agora). A descriçêo de cada cena está em `~/projetos/arckhe-curso-codex-18-v6/context/cenas.tsv` — escreva o `alt` em português descrevendo essa cena e o que ela ensina. Se a imagem ainda nêo existir na sua cópia, crie um placeholder WebP 1280×720 só na cópia (o auditor mede o peso) e siga.
 
 ## Material complementar (opcional, recomendado)
 Depois da `.fecho`, um `details.complementar` com 1–2 `.comp-sec` aprofundando o conceito a partir do módulo v2 correspondente (V6-DESIGN §3.7), sem fontes.
@@ -62,5 +62,5 @@ node ~/.claude/skills/formato-curso-v6/scripts/testar-motor.cjs $S/curso.html
 Itere até **toda aula ≥9/10, sem falha nos critérios 7, 8 e 10**, e o motor sem erro. Depois faça o **leitor simulado** (`references/TESTE-HUMANO.md` §1) em cada aula e corrija qualquer "travei".
 
 ## Entrega
-Copie de volta SOMENTE `aulas/aula-N.html` das suas aulas para `~/projetos/curso-codex-18-v6/aulas/`. Nêo mexa em curso.json, assets, landing, nem nas aulas dos outros. Sem commit. Sem API paga.
+Copie de volta SOMENTE `aulas/aula-N.html` das suas aulas para `~/projetos/arckhe-curso-codex-18-v6/aulas/`. Nêo mexa em curso.json, assets, landing, nem nas aulas dos outros. Sem commit. Sem API paga.
 Relate: nota do auditor por aula, o que corrigiu, resultado do leitor simulado, termos novos que definiu e dúvidas de conteúdo.
