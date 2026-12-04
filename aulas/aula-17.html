@@ -1,131 +1,103 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <section class="view" id="v-aula-17" data-aula="17" data-tempo="15min">
 <div class="aula">
 <header class="a-hero">
   <p class="kicker">Aula 17 de 18</p>
   <h1>Tarefas agendadas: o Codex <em>no piloto</em></h1>
-  <figure class="cena"><img src="assets/img/aula-17.webp" width="1280" height="720" alt="Jorge, dono de loja de materiais de construêÂ§êÂ£o, chega cedo êÂ  loja e encontra um relatêÂ³rio impresso esperando no balcêÂ£o ao lado do notebook, com o relêÂ³gio da parede marcando o comeêÂ§o da manhêÂ£."></figure>
-  <p class="promise">VocêÂª consegue criar uma tarefa semanal que roda sozinha no horêÂ¡rio marcado e sêÂ³ prepara um rascunho para vocêÂª revisar.</p>
-  <p class="why">Tem pedido que vocêÂª faz toda semana, igualzinho. SêÂ³ muda o dia. Na semana corrida, ele fica para depois ou sai mal escrito. Nesta aula o pedido ganha um horêÂ¡rio e o Codex trabalha sem vocêÂª lembrar.</p>
+  <figure class="cena"><img src="assets/img/aula-17.webp" width="1280" height="720" alt="Jorge, dono de loja de materiais de construção, chega cedo à loja e encontra um relatório impresso esperando no balcão ao lado do notebook, com o relógio da parede marcando o começo da manhã."></figure>
+  <p class="promise">Você consegue criar uma tarefa semanal que roda sozinha no horário marcado e só prepara um rascunho para você revisar.</p>
+  <p class="why">Tem pedido que você faz toda semana, igualzinho. Só muda o dia. Na semana corrida, ele fica para depois ou sai mal escrito. Nesta aula o pedido ganha um horário e o Codex trabalha sem você lembrar.</p>
   <div class="em1min">
     <p class="k">Em 1 minuto</p>
     <ol>
-      <li>Uma tarefa agendada êÂ© um pedido comum mais um horêÂ¡rio.</li>
+      <li>Uma tarefa agendada é um pedido comum mais um horário.</li>
       <li>Ela usa o mesmo projeto, as mesmas regras e o mesmo modelo de sempre.</li>
-      <li>O que roda sozinho prepara. Enviar, pagar e apagar esperam vocêÂª.</li>
+      <li>O que roda sozinho prepara. Enviar, pagar e apagar esperam você.</li>
     </ol>
   </div>
 </header>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>A tarefa êÂ© um pedido com horêÂ¡rio</h2>
-  <p>NêÂ£o hêÂ¡ nada de especial dentro de uma <b>tarefa agendada</b>. êâ° o pedido que vocêÂª escreveria na caixa de mensagem, mais um dia e uma hora. Quando o relêÂ³gio chega lêÂ¡, o Codex cola esse pedido numa sessêÂ£o e comeêÂ§a a trabalhar.</p>
-  <p>Essa sessêÂ£o êÂ© igual a qualquer outra. Abre o mesmo projeto, lêÂª o mesmo <span class="gterm" data-def="arquivo de texto na pasta do projeto com as regras da casa. O Codex lêÂª antes de cada conversa nova.">AGENTS.md</span> e usa as mesmas <span class="gterm" data-def="receita reutilizêÂ¡vel: um arquivo SKILL.md com o nome, quando usar e os passos de uma tarefa.">skills</span>. Se o pedido êÂ© bom êÂ  mêÂ£o, serêÂ¡ bom agendado.</p>
-  <p data-ex="consultora">Toda sexta no fim da tarde, a Paula abria o Codex e digitava o mesmo pedido: o resumo da semana do projeto <b>paula-escritorio</b>. Agora o pedido estêÂ¡ agendado.</p>
+  <h2><span class="n">1</span>A tarefa é um pedido com horário</h2>
+  <p>Não há nada de especial dentro de uma <b>tarefa agendada</b>. É o pedido que você escreveria na caixa de mensagem, mais um dia e uma hora. Quando o relógio chega lá, o Codex cola esse pedido numa sessão e começa a trabalhar.</p>
+  <p>Essa sessão é igual a qualquer outra. Abre o mesmo projeto, lê o mesmo <span class="gterm" data-def="arquivo de texto na pasta do projeto com as regras da casa. O Codex lê antes de cada conversa nova.">AGENTS.md</span> e usa as mesmas <span class="gterm" data-def="receita reutilizável: um arquivo SKILL.md com o nome, quando usar e os passos de uma tarefa.">skills</span>. Se o pedido é bom à mão, será bom agendado.</p>
+  <p data-ex="consultora">Toda sexta no fim da tarde, a Paula abria o Codex e digitava o mesmo pedido: o resumo da semana do projeto <b>paula-escritorio</b>. Agora o pedido está agendado.</p>
   <figure class="largo">
     <div class="lado">
-      <div class="antes"><span class="rot">Pedir êÂ  mêÂ£o</span><p>Depende de ela lembrar na sexta.</p><p>Cada semana o pedido sai um pouco diferente.</p><p>Ela espera o resultado na frente da tela.</p></div>
-      <div class="depois"><span class="rot">Agendada</span><p>Roda toda sexta êÂ s 17h, sem lembrete.</p><p>O pedido êÂ© sempre o mesmo, jêÂ¡ testado.</p><p>Quando ela abre o Codex, o resumo estêÂ¡ pronto para ler.</p></div>
+      <div class="antes"><span class="rot">Pedir à mão</span><p>Depende de ela lembrar na sexta.</p><p>Cada semana o pedido sai um pouco diferente.</p><p>Ela espera o resultado na frente da tela.</p></div>
+      <div class="depois"><span class="rot">Agendada</span><p>Roda toda sexta às 17h, sem lembrete.</p><p>O pedido é sempre o mesmo, já testado.</p><p>Quando ela abre o Codex, o resumo está pronto para ler.</p></div>
     </div>
-    <figcaption>No cartêÂ£o <b>Agendada</b>, a Paula passa de quem produz o resumo para quem revisa.</figcaption>
+    <figcaption>No cartão <b>Agendada</b>, a Paula passa de quem produz o resumo para quem revisa.</figcaption>
   </figure>
-  <details class="mais"><summary>Por que testar êÂ  mêÂ£o antes de agendar?</summary><p>Rode o pedido uma vez na caixa de mensagem e confira o resultado. Agendar um pedido ruim sêÂ³ faz o erro se repetir com hora marcada.</p></details>
+  <details class="mais"><summary>Por que testar à mão antes de agendar?</summary><p>Rode o pedido uma vez na caixa de mensagem e confira o resultado. Agendar um pedido ruim só faz o erro se repetir com hora marcada.</p></details>
 </section>
 
 <section class="step" data-kind="pratica">
   <h2><span class="n">2</span>Quatro escolhas montam a tarefa</h2>
-  <p>No aplicativo, as tarefas ficam numa êÂ¡rea chamada <b>Agendadas</b>. O nome do botêÂ£o pode mudar entre versêÂµes; procure por "agendar" ou por um êÂ­cone de relêÂ³gio.</p>
-  <p>Toda tarefa pede quatro escolhas: onde roda, em que projeto, em que conversa e com que frequêÂªncia. A mais esquecida êÂ© onde roda. Uma tarefa <b>local</b> usa os arquivos do seu computador, entêÂ£o ele precisa estar ligado na hora marcada. Para comeêÂ§ar, escolha local e um horêÂ¡rio em que o computador fica ligado.</p>
-  <p data-ex="lojista">O Jorge quer, toda segunda êÂ s 7h, a lista dos itens com estoque baixo do projeto <b>loja-jorge</b>. Se ele desligar o computador da loja na sexta, a tarefa de segunda sêÂ³ roda quando ele ligar de novo.</p>
+  <p>No aplicativo, as tarefas ficam numa área chamada <b>Agendadas</b>. O nome do botão pode mudar entre versões; procure por "agendar" ou por um ícone de relógio.</p>
+  <p>Toda tarefa pede quatro escolhas: onde roda, em que projeto, em que conversa e com que frequência. A mais esquecida é onde roda. Uma tarefa <b>local</b> usa os arquivos do seu computador, então ele precisa estar ligado na hora marcada. Para começar, escolha local e um horário em que o computador fica ligado.</p>
+  <p data-ex="lojista">O Jorge quer, toda segunda às 7h, a lista dos itens com estoque baixo do projeto <b>loja-jorge</b>. Se ele desligar o computador da loja na sexta, a tarefa de segunda só roda quando ele ligar de novo.</p>
   <figure class="largo">
     <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Codex êÂ· Nova tarefa agendada</span></div>
+      <div class="tela-top"><i></i><i></i><i></i><span>Codex · Nova tarefa agendada</span></div>
       <div class="janela-body">
         <div class="item doc"><span class="pin">1</span> Onde roda: local (no computador da loja)</div>
         <div class="item pasta"><span class="pin">2</span> Projeto: loja-jorge</div>
-        <div class="item doc"><span class="pin">3</span> Conversa: uma conversa sêÂ³ da tarefa</div>
-        <div class="item doc"><span class="pin">4</span> FrequêÂªncia: semanal êÂ· segunda êÂ· 07:00</div>
+        <div class="item doc"><span class="pin">3</span> Conversa: uma conversa só da tarefa</div>
+        <div class="item doc"><span class="pin">4</span> Frequência: semanal · segunda · 07:00</div>
         <div class="item botao">Salvar</div>
       </div>
     </div>
     <ol class="passos">
       <li><span class="pin">1</span><span>Local exige o computador ligado. Na nuvem, roda mesmo com ele desligado.</span></li>
       <li><span class="pin">2</span><span>Sem projeto, a tarefa roda sem as regras e os arquivos dele.</span></li>
-      <li><span class="pin">3</span><span>Na dêÂºvida, "uma conversa sêÂ³ da tarefa": fica separada do resto, guarda o histêÂ³rico e permite comparar semanas.</span></li>
-      <li><span class="pin">4</span><span>TambêÂ©m hêÂ¡ a cada hora, todo dia e frequêÂªncia personalizada.</span></li>
+      <li><span class="pin">3</span><span>Na dúvida, "uma conversa só da tarefa": fica separada do resto, guarda o histórico e permite comparar semanas.</span></li>
+      <li><span class="pin">4</span><span>Também há a cada hora, todo dia e frequência personalizada.</span></li>
     </ol>
   </figure>
-  <details class="mais"><summary>As trêÂªs opêÂ§êÂµes de conversa</summary><p><b>Nova a cada vez:</b> cada execuêÂ§êÂ£o abre uma conversa limpa, bom para relatêÂ³rios independentes. <b>Uma conversa sêÂ³ da tarefa:</b> todas as execuêÂ§êÂµes caem no mesmo lugar. <b>Uma conversa existente:</b> o pedido entra numa conversa que vocêÂª jêÂ¡ usa, bom para acompanhar um trabalho em andamento.</p></details>
+  <details class="mais"><summary>As três opções de conversa</summary><p><b>Nova a cada vez:</b> cada execução abre uma conversa limpa, bom para relatórios independentes. <b>Uma conversa só da tarefa:</b> todas as execuções caem no mesmo lugar. <b>Uma conversa existente:</b> o pedido entra numa conversa que você já usa, bom para acompanhar um trabalho em andamento.</p></details>
 </section>
 
 <section class="step" data-kind="pratica">
-  <h2><span class="n">3</span>PeêÂ§a ao Codex para criar a tarefa</h2>
-  <p>Preencher o formulêÂ¡rio funciona, mas existe um caminho mais curto: pedir em portuguêÂªs. O Codex conhece o projeto. Sabe onde estêÂ¡ a planilha e o que as regras proêÂ­bem, entêÂ£o escreve o pedido da tarefa com esses detalhes.</p>
-  <p>Termine pedindo para ver o pedido antes de salvar. êâ° ali que vocêÂª percebe um horêÂ¡rio errado ou um limite esquecido.</p>
-  <p data-ex="lojista">O Jorge abriu o projeto da loja e escreveu o pedido abaixo, com dia, hora, o limite de unidades e o que a tarefa nêÂ£o pode fazer.</p>
+  <h2><span class="n">3</span>Peça ao Codex para criar a tarefa</h2>
+  <p>Preencher o formulário funciona, mas existe um caminho mais curto: pedir em português. O Codex conhece o projeto. Sabe onde está a planilha e o que as regras proíbem, então escreve o pedido da tarefa com esses detalhes.</p>
+  <p>Termine pedindo para ver o pedido antes de salvar. É ali que você percebe um horário errado ou um limite esquecido.</p>
+  <p data-ex="lojista">O Jorge abriu o projeto da loja e escreveu o pedido abaixo, com dia, hora, o limite de unidades e o que a tarefa não pode fazer.</p>
   <figure class="largo">
     <div class="tela">
       <div class="tela-top"><i></i><i></i><i></i><span>Codex</span></div>
       <div class="tela-body">
-        <p class="msg eu"><span class="quem">VocêÂª</span>Crie uma tarefa agendada neste projeto: toda segunda-feira êÂ s 7h, leia o estoque.csv e me entregue a lista dos itens com menos de 10 unidades, do mais crêÂ­tico ao menos crêÂ­tico. Use uma conversa sêÂ³ para essa tarefa.
-A tarefa sêÂ³ prepara a lista: nêÂ£o faêÂ§a pedido a fornecedor nem mande mensagem para ninguêÂ©m.
-Antes de salvar, me mostre o pedido completo que vocêÂª vai agendar.</p>
-        <p class="msg ia ok"><span class="quem">Codex</span>Li loja-jorge/AGENTS.md e estoque.csv. Este êÂ© o pedido que vou agendar (toda segunda, 7h, conversa prêÂ³pria):
-"Leia estoque.csv e liste os itens com menos de 10 unidades, do mais crêÂ­tico ao menos crêÂ­tico. SêÂ³ prepare a lista: nêÂ£o faêÂ§a pedido a fornecedor nem mande mensagem para ninguêÂ©m."
+        <p class="msg eu"><span class="quem">Você</span>Crie uma tarefa agendada neste projeto: toda segunda-feira às 7h, leia o estoque.csv e me entregue a lista dos itens com menos de 10 unidades, do mais crítico ao menos crítico. Use uma conversa só para essa tarefa.
+A tarefa só prepara a lista: não faça pedido a fornecedor nem mande mensagem para ninguém.
+Antes de salvar, me mostre o pedido completo que você vai agendar.</p>
+        <p class="msg ia ok"><span class="quem">Codex</span>Li loja-jorge/AGENTS.md e estoque.csv. Este é o pedido que vou agendar (toda segunda, 7h, conversa própria):
+"Leia estoque.csv e liste os itens com menos de 10 unidades, do mais crítico ao menos crítico. Só prepare a lista: não faça pedido a fornecedor nem mande mensagem para ninguém."
 Posso salvar?</p>
       </div>
-      <p class="tela-nota bom">O limite "nêÂ£o faêÂ§a pedido a fornecedor" voltou escrito no pedido. SêÂ³ entêÂ£o o Jorge responde "pode salvar".</p>
+      <p class="tela-nota bom">O limite "não faça pedido a fornecedor" voltou escrito no pedido. Só então o Jorge responde "pode salvar".</p>
     </div>
-    <figcaption>Depois de salva, a tarefa aparece em <b>Agendadas</b> e a conversa dela ganha um êÂ­cone de relêÂ³gio.</figcaption>
+    <figcaption>Depois de salva, a tarefa aparece em <b>Agendadas</b> e a conversa dela ganha um ícone de relógio.</figcaption>
   </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, êÂ© normal</span>Se o horêÂ¡rio ou o limite voltar diferente do que vocêÂª pediu, nêÂ£o salve. Responda na mesma conversa sêÂ³ com a correêÂ§êÂ£o, por exemplo "êÂ© segunda êÂ s 7h, nêÂ£o êÂ s 17h", e peêÂ§a para mostrar de novo.</p></div>
+  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se o horário ou o limite voltar diferente do que você pediu, não salve. Responda na mesma conversa só com a correção, por exemplo "é segunda às 7h, não às 17h", e peça para mostrar de novo.</p></div>
 </section>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">4</span>O que roda sozinho prepara; quem decide êÂ© vocêÂª</h2>
-  <p>Na frente da tela, vocêÂª vêÂª cada passo e pode interromper. Numa tarefa agendada, ninguêÂ©m estêÂ¡ olhando. Por isso a regra êÂ© simples: rascunho, lista e relatêÂ³rio podem rodar sozinhos. Enviar, pagar e apagar sêÂ³ com vocêÂª presente.</p>
-  <p>Escreva no pedido o que a tarefa nêÂ£o pode fazer. PeêÂ§a tambêÂ©m um registro no fim, e revise uma a uma as execuêÂ§êÂµes da primeira semana.</p>
-  <p data-ex="consultora">A tarefa de sexta da Paula escreve o resumo da semana e os rascunhos de e-mail de acompanhamento. Mas os e-mails ficam como rascunho: quem envia êÂ© ela, na segunda, depois de ler.</p>
+  <h2><span class="n">4</span>O que roda sozinho prepara; quem decide é você</h2>
+  <p>Na frente da tela, você vê cada passo e pode interromper. Numa tarefa agendada, ninguém está olhando. Por isso a regra é simples: rascunho, lista e relatório podem rodar sozinhos. Enviar, pagar e apagar só com você presente.</p>
+  <p>Escreva no pedido o que a tarefa não pode fazer. Peça também um registro no fim, e revise uma a uma as execuções da primeira semana.</p>
+  <p data-ex="consultora">A tarefa de sexta da Paula escreve o resumo da semana e os rascunhos de e-mail de acompanhamento. Mas os e-mails ficam como rascunho: quem envia é ela, na segunda, depois de ler.</p>
   <figure class="largo">
     <div class="lado">
       <div class="depois"><span class="rot">Pode rodar sozinha</span><p>Resumo da semana para ler.</p><p>Lista de estoque baixo.</p><p>Rascunho de e-mail, sem enviar.</p></div>
-      <div class="neutro"><span class="rot">Espera vocêÂª</span><p>Enviar e-mail a cliente.</p><p>Fazer pedido ao fornecedor.</p><p>Apagar arquivos antigos.</p></div>
+      <div class="neutro"><span class="rot">Espera você</span><p>Enviar e-mail a cliente.</p><p>Fazer pedido ao fornecedor.</p><p>Apagar arquivos antigos.</p></div>
     </div>
-    <figcaption>Tudo no cartêÂ£o <b>Espera vocêÂª</b> mexe com gente, dinheiro ou dados. A tarefa prepara; a decisêÂ£o fica com vocêÂª.</figcaption>
+    <figcaption>Tudo no cartão <b>Espera você</b> mexe com gente, dinheiro ou dados. A tarefa prepara; a decisão fica com você.</figcaption>
   </figure>
   <div class="quiz" data-answer="b">
     <p class="qk">Teste-se</p>
-    <p class="q">Qual destas êÂ© uma boa primeira tarefa agendada?</p>
-    <button class="opt" data-k="a" data-fb="Responder cliente sozinho, sem ninguêÂ©m olhando, êÂ© decisêÂ£o que deve esperar vocêÂª.">Toda noite, responder os e-mails dos clientes</button>
-    <button class="opt" data-k="b" data-fb="SêÂ³ produz texto para vocêÂª ler. Se sair ruim, nada aconteceu com ninguêÂ©m.">Toda sexta, escrever o resumo da semana</button>
-    <button class="opt" data-k="c" data-fb="Apagar nêÂ£o tem volta. Uma tarefa sem supervisêÂ£o nêÂ£o deve apagar arquivos.">Todo dia, apagar os arquivos antigos da pasta</button>
+    <p class="q">Qual destas é uma boa primeira tarefa agendada?</p>
+    <button class="opt" data-k="a" data-fb="Responder cliente sozinho, sem ninguém olhando, é decisão que deve esperar você.">Toda noite, responder os e-mails dos clientes</button>
+    <button class="opt" data-k="b" data-fb="Só produz texto para você ler. Se sair ruim, nada aconteceu com ninguém.">Toda sexta, escrever o resumo da semana</button>
+    <button class="opt" data-k="c" data-fb="Apagar não tem volta. Uma tarefa sem supervisão não deve apagar arquivos.">Todo dia, apagar os arquivos antigos da pasta</button>
     <p class="qfb" aria-live="polite"></p>
   </div>
 </section>
@@ -134,24 +106,24 @@ Posso salvar?</p>
   <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
   <h3 class="ph">Crie a sua tarefa semanal de rascunho</h3>
   <p class="pgoal">Pronto quando a tarefa aparecer em Agendadas, com dia e hora certos e o limite escrito no pedido. No computador, cerca de 10 minutos.</p>
-  <p class="psafe">A tarefa sêÂ³ prepara texto e o limite fica escrito no pedido. Nada êÂ© enviado a ninguêÂ©m. Se algo sair errado, pause ou apague a tarefa na êÂ¡rea Agendadas.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Crie uma tarefa agendada neste projeto: toda &lt;dia da semana&gt; êÂ s &lt;hora&gt;,
+  <p class="psafe">A tarefa só prepara texto e o limite fica escrito no pedido. Nada é enviado a ninguém. Se algo sair errado, pause ou apague a tarefa na área Agendadas.</p>
+  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Crie uma tarefa agendada neste projeto: toda &lt;dia da semana&gt; às &lt;hora&gt;,
 &lt;o que ela deve preparar, ex.: escreva o resumo da semana a partir dos arquivos da pasta&gt;.
-Use uma conversa sêÂ³ para essa tarefa.
+Use uma conversa só para essa tarefa.
 
-A tarefa sêÂ³ prepara um rascunho: &lt;o que ela nêÂ£o pode fazer, ex.: nêÂ£o envie e-mail nem mensagem para ninguêÂ©m&gt;.
-No fim de cada execuêÂ§êÂ£o, anote o que vocêÂª fez.
+A tarefa só prepara um rascunho: &lt;o que ela não pode fazer, ex.: não envie e-mail nem mensagem para ninguém&gt;.
+No fim de cada execução, anote o que você fez.
 
-Antes de salvar, me mostre o pedido completo que vocêÂª vai agendar.</pre></div>
+Antes de salvar, me mostre o pedido completo que você vai agendar.</pre></div>
   <details class="mais"><summary>Veja o molde preenchido pela Paula</summary>
-    <p>Toda <b>sexta-feira êÂ s 17h</b>, escreva o resumo da semana do projeto: clientes atendidos, propostas abertas e o que ficou pendente. Use uma conversa sêÂ³ para essa tarefa. A tarefa sêÂ³ prepara um rascunho: <b>nêÂ£o envie e-mail nem mensagem para ninguêÂ©m</b>. No fim, anote o que vocêÂª fez. Antes de salvar, me mostre o pedido completo.</p>
+    <p>Toda <b>sexta-feira às 17h</b>, escreva o resumo da semana do projeto: clientes atendidos, propostas abertas e o que ficou pendente. Use uma conversa só para essa tarefa. A tarefa só prepara um rascunho: <b>não envie e-mail nem mensagem para ninguém</b>. No fim, anote o que você fez. Antes de salvar, me mostre o pedido completo.</p>
   </details>
   <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Rode uma vez êÂ  mêÂ£o, na caixa de mensagem, o pedido que vai virar tarefa. Gostou do resultado? Abra o projeto, copie o molde e troque o que estêÂ¡ entre &lt; &gt;. Se a tarefa for local, escolha um horêÂ¡rio em que o computador fica ligado.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="1"> <span>Rode uma vez à mão, na caixa de mensagem, o pedido que vai virar tarefa. Gostou do resultado? Abra o projeto, copie o molde e troque o que está entre &lt; &gt;. Se a tarefa for local, escolha um horário em que o computador fica ligado.</span></label></li>
     <li><label><input type="checkbox" data-ptask="2"> <span>Leia o pedido que o Codex mostrar. Confira dia, hora e o limite antes de responder "pode salvar".</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Abra a êÂ¡rea Agendadas e confira se a tarefa estêÂ¡ lêÂ¡ e se a conversa dela tem o êÂ­cone de relêÂ³gio.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="3"> <span>Abra a área Agendadas e confira se a tarefa está lá e se a conversa dela tem o ícone de relógio.</span></label></li>
   </ol>
-  <p class="pdone">VocêÂª criou uma tarefa que trabalha toda semana sozinha, dentro de um limite que vocêÂª escreveu.</p>
+  <p class="pdone">Você criou uma tarefa que trabalha toda semana sozinha, dentro de um limite que você escreveu.</p>
 </section>
 
 <div class="fecho">
@@ -159,43 +131,43 @@ Antes de salvar, me mostre o pedido completo que vocêÂª vai agendar.</pre><
     <p class="k">Cola da aula</p>
     <h3>Tarefas agendadas</h3>
     <ol>
-      <li><span><b>Pedido + horêÂ¡rio</b>teste êÂ  mêÂ£o primeiro; sêÂ³ depois agende.</span></li>
-      <li><span><b>Quatro escolhas</b>onde roda, projeto, conversa e frequêÂªncia. Local pede mêÂ¡quina ligada.</span></li>
-      <li><span><b>Prepara, nêÂ£o decide</b>escreva no pedido o que ela nêÂ£o pode fazer.</span></li>
+      <li><span><b>Pedido + horário</b>teste à mão primeiro; só depois agende.</span></li>
+      <li><span><b>Quatro escolhas</b>onde roda, projeto, conversa e frequência. Local pede máquina ligada.</span></li>
+      <li><span><b>Prepara, não decide</b>escreva no pedido o que ela não pode fazer.</span></li>
     </ol>
   </div>
   <div class="next-action">
-    <p class="nak">Seu prêÂ³ximo passo</p>
-    <p class="na-win">VocêÂª jêÂ¡ sabe deixar um pedido semanal rodando sozinho, com limite escrito.</p>
-    <p class="na-action">Na primeira execuêÂ§êÂ£o da sua tarefa, abra a conversa dela e leia o resultado inteiro. Se algo veio errado, corrija o pedido da tarefa na mesma hora.</p>
-    <p class="na-hook">Na prêÂ³xima aula: projeto, regras, receitas, ajudantes e tarefas. Falta comandar tudo isso sem teclado, sêÂ³ falando, e montar a sua rotina semanal.</p>
+    <p class="nak">Seu próximo passo</p>
+    <p class="na-win">Você já sabe deixar um pedido semanal rodando sozinho, com limite escrito.</p>
+    <p class="na-action">Na primeira execução da sua tarefa, abra a conversa dela e leia o resultado inteiro. Se algo veio errado, corrija o pedido da tarefa na mesma hora.</p>
+    <p class="na-hook">Na próxima aula: projeto, regras, receitas, ajudantes e tarefas. Falta comandar tudo isso sem teclado, só falando, e montar a sua rotina semanal.</p>
   </div>
 </div>
 
 <details class="complementar">
-  <summary>Material complementar<small>Aprofundamento do têÂ³pico. NêÂ£o conta no tempo da aula.</small></summary>
+  <summary>Material complementar<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary>
   <section class="comp-sec">
-    <h3>Montar êÂ  mêÂ£o, pelo formulêÂ¡rio</h3>
+    <h3>Montar à mão, pelo formulário</h3>
     <ol>
-      <li>Na êÂ¡rea Agendadas, crie uma tarefa nova.</li>
-      <li>DêÂª um nome curto que diga o que êÂ©, como "Resumo da semana", e cole o pedido jêÂ¡ testado.</li>
+      <li>Na área Agendadas, crie uma tarefa nova.</li>
+      <li>Dê um nome curto que diga o que é, como "Resumo da semana", e cole o pedido já testado.</li>
       <li>Escolha o projeto. Sem ele, volta o chat que esquece.</li>
-      <li>Marque a frequêÂªncia, o dia e a hora, e salve.</li>
+      <li>Marque a frequência, o dia e a hora, e salve.</li>
     </ol>
-    <h3>Boas prêÂ¡ticas</h3>
-    <p>Use a permissêÂ£o mais restrita que dêÂª conta do trabalho (aula 10). Evite tarefa com acesso total rodando de madrugada e nunca agende algo que nêÂ£o foi testado êÂ  mêÂ£o.</p>
+    <h3>Boas práticas</h3>
+    <p>Use a permissão mais restrita que dê conta do trabalho (aula 10). Evite tarefa com acesso total rodando de madrugada e nunca agende algo que não foi testado à mão.</p>
     <h4>Faxina mensal na lista</h4>
-    <p>Uma vez por mêÂªs, abra a êÂ¡rea Agendadas e pergunte, para cada tarefa: "eu ainda leio o que ela entrega?". Se nêÂ£o, pause ou apague. Tarefa esquecida gasta cota e cria resultado que ninguêÂ©m olha.</p>
+    <p>Uma vez por mês, abra a área Agendadas e pergunte, para cada tarefa: "eu ainda leio o que ela entrega?". Se não, pause ou apague. Tarefa esquecida gasta cota e cria resultado que ninguém olha.</p>
   </section>
 </details>
-<nav class="lnav"><a href="#trilha">ê¢â Â trilha</a><a class="next" href="#aula-18">prêÂ³xima aula ê¢â â</a></nav>
-<p class="aula-pe">Aula 17 êÂ· Codex 18 v6 êÂ· ARCKHÉ AI</p>
+<nav class="lnav"><a href="#trilha">← trilha</a><a class="next" href="#aula-18">próxima aula →</a></nav>
+<p class="aula-pe">Aula 17 · Codex 18 v6 · ARCKHÉ AI.CLUB</p>
 </div>
 <script type="application/json" id="cards-17">
 [
-  {"front":"A tarefa local do Jorge, marcada para segunda êÂ s 7h, nêÂ£o rodou. Qual êÂ© a primeira coisa a conferir?","back":"Se o computador da loja estava ligado na hora. Tarefa local usa os arquivos da mêÂ¡quina e sêÂ³ roda com ela ligada."},
-  {"front":"VocêÂª quer comparar o estoque desta semana com o da semana passada. Que opêÂ§êÂ£o de conversa escolhe para a tarefa?","back":"Uma conversa sêÂ³ da tarefa: todas as execuêÂ§êÂµes caem no mesmo lugar e dêÂ¡ para comparar."},
-  {"front":"Por que terminar o pedido de criaêÂ§êÂ£o com \"me mostre o pedido completo antes de salvar\"?","back":"êâ° o ponto de controle: vocêÂª vêÂª se o horêÂ¡rio e os limites saêÂ­ram certos antes de a tarefa comeêÂ§ar a rodar sozinha."}
+  {"front":"A tarefa local do Jorge, marcada para segunda às 7h, não rodou. Qual é a primeira coisa a conferir?","back":"Se o computador da loja estava ligado na hora. Tarefa local usa os arquivos da máquina e só roda com ela ligada."},
+  {"front":"Você quer comparar o estoque desta semana com o da semana passada. Que opção de conversa escolhe para a tarefa?","back":"Uma conversa só da tarefa: todas as execuções caem no mesmo lugar e dá para comparar."},
+  {"front":"Por que terminar o pedido de criação com \"me mostre o pedido completo antes de salvar\"?","back":"É o ponto de controle: você vê se o horário e os limites saíram certos antes de a tarefa começar a rodar sozinha."}
 ]
 </script>
 </section>

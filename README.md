@@ -12,6 +12,6 @@ Manutenção: edite `aulas/aula-N.html`, rode `python3 ~/.claude/skills/formato-
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/cursos/316-codex-18-v6-os-18-conceitos-que-fazem-o-codex-trabalhar-por-voce/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/)

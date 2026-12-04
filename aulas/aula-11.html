@@ -1,57 +1,29 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <section class="view" id="v-aula-11" data-aula="11" data-tempo="15min">
 <div class="aula">
 <header class="a-hero">
   <p class="kicker">Aula 11 de 18</p>
-  <h1>Skills: receitas <em>reutilizêÂ¡veis</em></h1>
-  <figure class="cena"><img src="assets/img/aula-11.webp" width="1280" height="720" alt="Paula, consultora de RH, faz panquecas na cozinha de casa lendo uma receita escrita êÂ  mêÂ£o, com o notebook aberto na mesa: a receita anotada garante que a prêÂ³xima saia igual."></figure>
-  <p class="promise">VocêÂª consegue transformar uma tarefa que deu certo numa skill e chamêÂ¡-la de novo numa conversa nova.</p>
-  <p class="why">Toda semana vocêÂª reescreve as mesmas instruêÂ§êÂµes: o tom, o tamanho, o que nêÂ£o pode faltar. E a correêÂ§êÂ£o que vocêÂª fez ontem some na conversa de hoje. Uma skill guarda esse jeito de fazer por escrito.</p>
+  <h1>Skills: receitas <em>reutilizáveis</em></h1>
+  <figure class="cena"><img src="assets/img/aula-11.webp" width="1280" height="720" alt="Paula, consultora de RH, faz panquecas na cozinha de casa lendo uma receita escrita à mão, com o notebook aberto na mesa: a receita anotada garante que a próxima saia igual."></figure>
+  <p class="promise">Você consegue transformar uma tarefa que deu certo numa skill e chamá-la de novo numa conversa nova.</p>
+  <p class="why">Toda semana você reescreve as mesmas instruções: o tom, o tamanho, o que não pode faltar. E a correção que você fez ontem some na conversa de hoje. Uma skill guarda esse jeito de fazer por escrito.</p>
   <div class="em1min">
     <p class="k">Em 1 minuto</p>
     <ol>
-      <li>Uma skill êÂ© uma receita escrita para o Codex repetir uma tarefa do mesmo jeito.</li>
-      <li>O jeito mais fêÂ¡cil de criar: fazer a tarefa uma vez, ajustar e pedir "transforme isso numa skill".</li>
-      <li>Para usar, peêÂ§a em portuguêÂªs ou chame pelo nome com uma barra na frente.</li>
+      <li>Uma skill é uma receita escrita para o Codex repetir uma tarefa do mesmo jeito.</li>
+      <li>O jeito mais fácil de criar: fazer a tarefa uma vez, ajustar e pedir "transforme isso numa skill".</li>
+      <li>Para usar, peça em português ou chame pelo nome com uma barra na frente.</li>
     </ol>
   </div>
 </header>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>Uma skill êÂ© uma receita que melhora</h2>
-  <p>Pense numa panqueca que queimou. VocêÂª anota na receita: "trinta segundos a menos de cada lado". A prêÂ³xima sai boa, e vocêÂª nem pensa mais nisso. Uma <span class="gterm" data-def="receita reutilizêÂ¡vel: um arquivo SKILL.md com o nome, quando usar e os passos de uma tarefa.">skill</span> funciona igual: cada correêÂ§êÂ£o entra na receita.</p>
-  <p data-ex="consultora">Paula escreve a descriêÂ§êÂ£o dos posts do LinkedIn toda semana. Antes, repetia as regras a cada pedido. Hoje, ela pede a descriêÂ§êÂ£o e o Codex jêÂ¡ segue o jeito dela.</p>
+  <h2><span class="n">1</span>Uma skill é uma receita que melhora</h2>
+  <p>Pense numa panqueca que queimou. Você anota na receita: "trinta segundos a menos de cada lado". A próxima sai boa, e você nem pensa mais nisso. Uma <span class="gterm" data-def="receita reutilizável: um arquivo SKILL.md com o nome, quando usar e os passos de uma tarefa.">skill</span> funciona igual: cada correção entra na receita.</p>
+  <p data-ex="consultora">Paula escreve a descrição dos posts do LinkedIn toda semana. Antes, repetia as regras a cada pedido. Hoje, ela pede a descrição e o Codex já segue o jeito dela.</p>
   <figure class="largo">
     <div class="lado">
-      <div class="antes"><span class="rot">Pedido solto toda vez</span><p>Paula cola as mesmas quatro regras em cada conversa.</p><p>Cada descriêÂ§êÂ£o sai de um jeito. A correêÂ§êÂ£o de ontem se perde.</p></div>
-      <div class="depois"><span class="rot">Com skill</span><p>As regras ficam escritas uma vez, num arquivo.</p><p>A descriêÂ§êÂ£o sai sempre no mesmo padrêÂ£o. CorreêÂ§êÂ£o nova vira regra fixa.</p></div>
+      <div class="antes"><span class="rot">Pedido solto toda vez</span><p>Paula cola as mesmas quatro regras em cada conversa.</p><p>Cada descrição sai de um jeito. A correção de ontem se perde.</p></div>
+      <div class="depois"><span class="rot">Com skill</span><p>As regras ficam escritas uma vez, num arquivo.</p><p>A descrição sai sempre no mesmo padrão. Correção nova vira regra fixa.</p></div>
       <p class="saldo"><b>Saldo:</b> quatro regras digitadas uma vez, em vez de toda semana.</p>
     </div>
   </figure>
@@ -59,20 +31,20 @@
 
 <section class="step" data-kind="fundamento">
   <h2><span class="n">2</span>Por dentro: etiqueta no topo, receita embaixo</h2>
-  <p>A skill mora numa pasta prêÂ³pria, com um arquivo chamado <span class="gterm" data-def="o arquivo da skill: no topo, nome e quando usar; embaixo, as instruêÂ§êÂµes.">SKILL.md</span>. No topo, entre duas linhas de trêÂªs traêÂ§os, ficam o nome e a descriêÂ§êÂ£o de quando usar. Embaixo, as instruêÂ§êÂµes em texto comum.</p>
-  <p>O Codex nêÂ£o lêÂª todas as receitas inteiras. Ele olha sêÂ³ as descriêÂ§êÂµes e escolhe a que serve. Por isso a descriêÂ§êÂ£o precisa dizer, com clareza, em que situaêÂ§êÂ£o a skill entra.</p>
-  <p data-ex="consultora">Esta êÂ© a skill de descriêÂ§êÂ£o de posts da Paula, inteira.</p>
+  <p>A skill mora numa pasta própria, com um arquivo chamado <span class="gterm" data-def="o arquivo da skill: no topo, nome e quando usar; embaixo, as instruções.">SKILL.md</span>. No topo, entre duas linhas de três traços, ficam o nome e a descrição de quando usar. Embaixo, as instruções em texto comum.</p>
+  <p>O Codex não lê todas as receitas inteiras. Ele olha só as descrições e escolhe a que serve. Por isso a descrição precisa dizer, com clareza, em que situação a skill entra.</p>
+  <p data-ex="consultora">Esta é a skill de descrição de posts da Paula, inteira.</p>
   <figure class="largo">
     <div class="janela">
       <div class="tela-top"><i></i><i></i><i></i><span>.agents/skills/descricao-post/SKILL.md</span></div>
       <div class="janela-body">
 <pre style="padding-top:16px"><code>---
 name: descricao-post
-description: Use quando eu pedir a descriêÂ§êÂ£o de um post para o LinkedIn.
+description: Use quando eu pedir a descrição de um post para o LinkedIn.
 ---
 # Regras
-- De 2 a 4 frases. Sem têÂ³picos.
-- Tom prêÂ³ximo e profissional.
+- De 2 a 4 frases. Sem tópicos.
+- Tom próximo e profissional.
 - Termine com uma pergunta para o leitor.
 # Passos
 1. Leia o rascunho que eu passar.
@@ -80,79 +52,79 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post para o Lin
 3. Escreva seguindo as regras.</code></pre>
       </div>
     </div>
-    <figcaption>As quatro primeiras linhas sêÂ£o a etiqueta: êÂ© tudo o que o Codex olha para decidir se usa a receita.</figcaption>
+    <figcaption>As quatro primeiras linhas são a etiqueta: é tudo o que o Codex olha para decidir se usa a receita.</figcaption>
   </figure>
 </section>
 
 <section class="step" data-kind="pratico">
-  <h2><span class="n">3</span>Crie a partir do que jêÂ¡ deu certo</h2>
-  <p>NêÂ£o escreva a skill do zero. FaêÂ§a a tarefa uma vez com o Codex, corrija atêÂ© ficar boa e, no fim, peêÂ§a a receita. Ele jêÂ¡ viu cada correêÂ§êÂ£o e escreve a skill a partir daêÂ­.</p>
-  <p data-ex="lojista">Jorge montou a promoêÂ§êÂ£o da semana com os itens parados no estoque. Pediu duas correêÂ§êÂµes: desconto de no mêÂ¡ximo 20% e o preêÂ§o antigo riscado. Depois, pediu a skill.</p>
+  <h2><span class="n">3</span>Crie a partir do que já deu certo</h2>
+  <p>Não escreva a skill do zero. Faça a tarefa uma vez com o Codex, corrija até ficar boa e, no fim, peça a receita. Ele já viu cada correção e escreve a skill a partir daí.</p>
+  <p data-ex="lojista">Jorge montou a promoção da semana com os itens parados no estoque. Pediu duas correções: desconto de no máximo 20% e o preço antigo riscado. Depois, pediu a skill.</p>
   <figure class="largo">
     <div class="tela">
       <div class="tela-top"><i></i><i></i><i></i><span>Codex</span></div>
       <div class="tela-body">
-        <p class="msg eu"><span class="quem">VocêÂª</span>A promoêÂ§êÂ£o ficou do jeito que eu queria. Transforme isso numa skill deste projeto. Inclua todas as correêÂ§êÂµes que eu fiz. Mostre o arquivo antes de salvar.</p>
+        <p class="msg eu"><span class="quem">Você</span>A promoção ficou do jeito que eu queria. Transforme isso numa skill deste projeto. Inclua todas as correções que eu fiz. Mostre o arquivo antes de salvar.</p>
         <p class="msg ia ok"><span class="quem">Codex</span>Vou criar .agents/skills/promocao-semana/SKILL.md:
 name: promocao-semana
-description: Use quando eu pedir a promoêÂ§êÂ£o da semana.
-Regras: desconto de no mêÂ¡ximo 20%; mostrar o preêÂ§o antigo riscado.
-Passos: 1. Ler estoque.csv. 2. ê¢â¬Â¦
+description: Use quando eu pedir a promoção da semana.
+Regras: desconto de no máximo 20%; mostrar o preço antigo riscado.
+Passos: 1. Ler estoque.csv. 2. …
 Posso salvar?</p>
       </div>
-      <p class="tela-nota bom">As duas correêÂ§êÂµes do Jorge viraram regras. Confira cada uma antes de aprovar.</p>
+      <p class="tela-nota bom">As duas correções do Jorge viraram regras. Confira cada uma antes de aprovar.</p>
     </div>
-    <figcaption>O pedido do aluno êÂ© o modelo da prêÂ¡tica. A resposta mostra a etiqueta e as regras.</figcaption>
+    <figcaption>O pedido do aluno é o modelo da prática. A resposta mostra a etiqueta e as regras.</figcaption>
   </figure>
 </section>
 
 <section class="step" data-kind="pratico">
   <h2><span class="n">4</span>Chame por texto ou pela barra, e melhore</h2>
-  <p>HêÂ¡ dois jeitos de usar a skill. Pedir em portuguêÂªs, e o Codex escolhe a receita pela descriêÂ§êÂ£o. Ou digitar na caixa de mensagem o nome dela com uma barra na frente: êÂ© o jeito garantido.</p>
+  <p>Há dois jeitos de usar a skill. Pedir em português, e o Codex escolhe a receita pela descrição. Ou digitar na caixa de mensagem o nome dela com uma barra na frente: é o jeito garantido.</p>
   <p data-ex="lojista">Na segunda seguinte, Jorge abriu uma conversa nova e testou os dois jeitos.</p>
   <figure class="largo">
     <div class="tela">
       <div class="tela-top"><i></i><i></i><i></i><span>Codex</span></div>
       <div class="tela-caso" data-rotulo="Por texto">
         <div class="tela-body">
-          <p class="msg eu"><span class="quem">VocêÂª</span>Monte a promoêÂ§êÂ£o da semana.</p>
-          <p class="msg ia ok"><span class="quem">Codex</span>Usando a skill promocao-semana. Li loja-jorge/estoque.csvê¢â¬Â¦</p>
+          <p class="msg eu"><span class="quem">Você</span>Monte a promoção da semana.</p>
+          <p class="msg ia ok"><span class="quem">Codex</span>Usando a skill promocao-semana. Li loja-jorge/estoque.csv…</p>
         </div>
-        <p class="tela-nota bom">Ele achou a receita pela descriêÂ§êÂ£o.</p>
+        <p class="tela-nota bom">Ele achou a receita pela descrição.</p>
       </div>
       <div class="tela-caso" data-rotulo="Pela barra">
         <div class="tela-body">
-          <p class="msg eu"><span class="quem">VocêÂª</span>/promocao-semana</p>
-          <p class="msg ia ok"><span class="quem">Codex</span>Usando a skill promocao-semana. Li loja-jorge/estoque.csvê¢â¬Â¦</p>
+          <p class="msg eu"><span class="quem">Você</span>/promocao-semana</p>
+          <p class="msg ia ok"><span class="quem">Codex</span>Usando a skill promocao-semana. Li loja-jorge/estoque.csv…</p>
         </div>
-        <p class="tela-nota bom">Pelo nome, nêÂ£o hêÂ¡ dêÂºvida sobre qual receita usar.</p>
+        <p class="tela-nota bom">Pelo nome, não há dúvida sobre qual receita usar.</p>
       </div>
     </div>
-    <figcaption><b>Toque nos dois botêÂµes</b>: o resultado êÂ© o mesmo, o caminho muda.</figcaption>
+    <figcaption><b>Toque nos dois botões</b>: o resultado é o mesmo, o caminho muda.</figcaption>
   </figure>
-  <p>Saiu algo de que vocêÂª nêÂ£o gostou? Diga "gostei disso, nêÂ£o daquilo; atualize a skill". A prêÂ³xima vez jêÂ¡ sai corrigida.</p>
-  <div class="calma"><p><span class="k">Se travou aqui, êÂ© normal</span>Pediu por texto e ele nêÂ£o usou a skill? A descriêÂ§êÂ£o estêÂ¡ vaga. Chame pela barra e peêÂ§a "deixe a descriêÂ§êÂ£o desta skill mais clara sobre quando usar".</p></div>
+  <p>Saiu algo de que você não gostou? Diga "gostei disso, não daquilo; atualize a skill". A próxima vez já sai corrigida.</p>
+  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Pediu por texto e ele não usou a skill? A descrição está vaga. Chame pela barra e peça "deixe a descrição desta skill mais clara sobre quando usar".</p></div>
 </section>
 
 <section class="practice" data-mode="prompt">
   <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
   <h3 class="ph">Guarde uma tarefa como skill</h3>
   <p class="pgoal">No computador, com o aplicativo do Codex aberto na pasta do seu projeto. Pronto quando a skill funcionar numa conversa nova. Cerca de 10 minutos.</p>
-  <p class="psafe">A skill êÂ© sêÂ³ um arquivo de texto dentro da sua pasta; nada vai para fora. Se ficar estranha, peêÂ§a para ele apagar a pasta da skill e comece de novo.</p>
+  <p class="psafe">A skill é só um arquivo de texto dentro da sua pasta; nada vai para fora. Se ficar estranha, peça para ele apagar a pasta da skill e comece de novo.</p>
   <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">A tarefa que fizemos agora ficou do jeito que eu queria. Transforme-a numa skill deste projeto, em .agents/skills/&lt;nome-curto&gt;/SKILL.md.
-No topo, entre linhas de ---, coloque name e uma description dizendo em que situaêÂ§êÂ£o usar.
-Embaixo, escreva as regras (inclua todas as correêÂ§êÂµes que eu fiz) e os passos em ordem.
+No topo, entre linhas de ---, coloque name e uma description dizendo em que situação usar.
+Embaixo, escreva as regras (inclua todas as correções que eu fiz) e os passos em ordem.
 Mostre o arquivo antes de salvar.</pre>
-  <p>VocêÂª nêÂ£o cria a pasta: o Codex cria sozinho. VocêÂª sêÂ³ troca o nome curto entre &lt; &gt;, por exemplo resposta-candidato.</p></div>
+  <p>Você não cria a pasta: o Codex cria sozinho. Você só troca o nome curto entre &lt; &gt;, por exemplo resposta-candidato.</p></div>
   <details class="mais"><summary>Veja o nome escolhido pela Paula</summary>
-    <p>Paula usou <b>resposta-candidato</b>, para a tarefa de responder candidatos de uma vaga em trêÂªs a cinco frases cordiais.</p>
+    <p>Paula usou <b>resposta-candidato</b>, para a tarefa de responder candidatos de uma vaga em três a cinco frases cordiais.</p>
   </details>
   <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>FaêÂ§a uma tarefa pequena que se repete no seu trabalho e corrija atêÂ© ficar boa.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Copie o pedido, troque o nome entre &lt; &gt; e confira se as suas correêÂ§êÂµes estêÂ£o no arquivo antes de aprovar.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Abra uma conversa nova e chame a skill pela barra, com o nome que vocêÂª deu.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="1"> <span>Faça uma tarefa pequena que se repete no seu trabalho e corrija até ficar boa.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="2"> <span>Copie o pedido, troque o nome entre &lt; &gt; e confira se as suas correções estão no arquivo antes de aprovar.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="3"> <span>Abra uma conversa nova e chame a skill pela barra, com o nome que você deu.</span></label></li>
   </ol>
-  <p class="pdone">VocêÂª transformou uma tarefa sua numa receita que o Codex repete do mesmo jeito.</p>
+  <p class="pdone">Você transformou uma tarefa sua numa receita que o Codex repete do mesmo jeito.</p>
 </section>
 
 <div class="fecho">
@@ -160,32 +132,32 @@ Mostre o arquivo antes de salvar.</pre>
     <p class="k">Cola da aula</p>
     <h3>Skills</h3>
     <ol>
-      <li><span><b>Receita</b>um SKILL.md com etiqueta no topo e instruêÂ§êÂµes embaixo.</span></li>
-      <li><span><b>Criar</b>faêÂ§a uma vez, corrija e peêÂ§a "transforme isso numa skill".</span></li>
-      <li><span><b>Usar</b>peêÂ§a em portuguêÂªs ou chame com a barra; corrija e atualize.</span></li>
+      <li><span><b>Receita</b>um SKILL.md com etiqueta no topo e instruções embaixo.</span></li>
+      <li><span><b>Criar</b>faça uma vez, corrija e peça "transforme isso numa skill".</span></li>
+      <li><span><b>Usar</b>peça em português ou chame com a barra; corrija e atualize.</span></li>
     </ol>
   </div>
   <div class="next-action">
-    <p class="nak">Seu prêÂ³ximo passo</p>
-    <p class="na-win">VocêÂª jêÂ¡ guarda o seu jeito de fazer uma tarefa para o Codex repetir.</p>
-    <p class="na-action">Esta semana, escolha mais uma tarefa que vocêÂª repete toda segunda e transforme em skill depois de fazêÂª-la bem uma vez.</p>
-    <p class="na-hook">Na prêÂ³xima aula: onde exatamente essa receita mora, e como trazer as que vocêÂª jêÂ¡ tem em outra ferramenta.</p>
+    <p class="nak">Seu próximo passo</p>
+    <p class="na-win">Você já guarda o seu jeito de fazer uma tarefa para o Codex repetir.</p>
+    <p class="na-action">Esta semana, escolha mais uma tarefa que você repete toda segunda e transforme em skill depois de fazê-la bem uma vez.</p>
+    <p class="na-hook">Na próxima aula: onde exatamente essa receita mora, e como trazer as que você já tem em outra ferramenta.</p>
   </div>
 </div>
 <details class="complementar">
-  <summary>Material complementar<small>Aprofundamento do têÂ³pico. NêÂ£o conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>Curta ou longa</h3><p>Uma skill pode ter cinco linhas ou duas pêÂ¡ginas. Comece com as regras que vocêÂª mais repete. Ela cresce a cada correêÂ§êÂ£o.</p>
-    <h3>Encadear receitas</h3><p>Uma skill pode levar êÂ  outra. Paula grava um vêÂ­deo, usa a skill de descriêÂ§êÂ£o, depois a de post do LinkedIn e, por fim, a de artigo. No fim, ela pergunta "que skills vocêÂª usou?" e o Codex lista.</p>
-    <h4>Experimente agora</h4><p>Abra uma conversa nova no projeto e pergunte "que skills vocêÂª tem disponêÂ­veis neste projeto?". A sua skill tem de aparecer, com a descriêÂ§êÂ£o que vocêÂª escreveu.</p></section>
+  <summary>Material complementar<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary>
+  <section class="comp-sec"><h3>Curta ou longa</h3><p>Uma skill pode ter cinco linhas ou duas páginas. Comece com as regras que você mais repete. Ela cresce a cada correção.</p>
+    <h3>Encadear receitas</h3><p>Uma skill pode levar à outra. Paula grava um vídeo, usa a skill de descrição, depois a de post do LinkedIn e, por fim, a de artigo. No fim, ela pergunta "que skills você usou?" e o Codex lista.</p>
+    <h4>Experimente agora</h4><p>Abra uma conversa nova no projeto e pergunte "que skills você tem disponíveis neste projeto?". A sua skill tem de aparecer, com a descrição que você escreveu.</p></section>
 </details>
-<nav class="lnav"><a href="#aula-10">ê¢â Â aula anterior</a><a class="next" href="#aula-12">prêÂ³xima aula ê¢â â</a></nav>
-<p class="aula-pe">Aula 11 êÂ· Codex 18 v6 êÂ· ARCKHÉ AI</p>
+<nav class="lnav"><a href="#aula-10">← aula anterior</a><a class="next" href="#aula-12">próxima aula →</a></nav>
+<p class="aula-pe">Aula 11 · Codex 18 v6 · ARCKHÉ AI.CLUB</p>
 </div>
 <script type="application/json" id="cards-11">
 [
-  {"front":"VocêÂª pediu a promoêÂ§êÂ£o da semana em portuguêÂªs e o Codex nêÂ£o usou a sua skill. Qual parte do arquivo provavelmente estêÂ¡ fraca?","back":"A descriêÂ§êÂ£o no topo. êâ° por ela que o Codex decide se a receita serve; se for vaga, ele nêÂ£o a escolhe."},
-  {"front":"Qual o jeito mais fêÂ¡cil de criar a primeira skill: escrever do zero ou partir de uma tarefa pronta?","back":"Partir de uma tarefa que jêÂ¡ deu certo na conversa. O Codex viu as correêÂ§êÂµes e as pêÂµe na receita."},
-  {"front":"A descriêÂ§êÂ£o gerada pela skill saiu longa demais. O que vocêÂª diz ao Codex?","back":"Que gostou do resto, mas quer no mêÂ¡ximo quatro frases, e que atualize a skill com essa regra."}
+  {"front":"Você pediu a promoção da semana em português e o Codex não usou a sua skill. Qual parte do arquivo provavelmente está fraca?","back":"A descrição no topo. É por ela que o Codex decide se a receita serve; se for vaga, ele não a escolhe."},
+  {"front":"Qual o jeito mais fácil de criar a primeira skill: escrever do zero ou partir de uma tarefa pronta?","back":"Partir de uma tarefa que já deu certo na conversa. O Codex viu as correções e as põe na receita."},
+  {"front":"A descrição gerada pela skill saiu longa demais. O que você diz ao Codex?","back":"Que gostou do resto, mas quer no máximo quatro frases, e que atualize a skill com essa regra."}
 ]
 </script>
 </section>

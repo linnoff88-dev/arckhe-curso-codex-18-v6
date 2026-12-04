@@ -1,200 +1,172 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <section class="view" id="v-aula-9" data-aula="9" data-tempo="15min">
 <div class="aula">
 <header class="a-hero">
   <p class="kicker">Aula 9 de 18</p>
-  <h1>EsforêÂ§o e modo rêÂ¡pido: <em>quanto ele pensa</em></h1>
-  <figure class="cena"><img src="assets/img/aula-9.webp" width="1280" height="720" alt="Jorge, dono de loja de materiais de construêÂ§êÂ£o, ajusta o botêÂ£o de um rêÂ¡dio antigo no balcêÂ£o enquanto olha o notebook: o esforêÂ§o êÂ© um botêÂ£o que se regula para cada tarefa."></figure>
-  <p class="promise">VocêÂª consegue montar a sua tabela tarefa ê¢â â modelo ê¢â â esforêÂ§o e salvêÂ¡-la no seu projeto.</p>
-  <p class="why">Escolher o modelo êÂ© metade da decisêÂ£o. A outra metade êÂ© dizer quanto ele pensa antes de responder. EsforêÂ§o alto num e-mail simples gasta cota êÂ  toa; esforêÂ§o baixo num problema difêÂ­cil devolve uma resposta rasa.</p>
+  <h1>Esforço e modo rápido: <em>quanto ele pensa</em></h1>
+  <figure class="cena"><img src="assets/img/aula-9.webp" width="1280" height="720" alt="Jorge, dono de loja de materiais de construção, ajusta o botão de um rádio antigo no balcão enquanto olha o notebook: o esforço é um botão que se regula para cada tarefa."></figure>
+  <p class="promise">Você consegue montar a sua tabela tarefa → modelo → esforço e salvá-la no seu projeto.</p>
+  <p class="why">Escolher o modelo é metade da decisão. A outra metade é dizer quanto ele pensa antes de responder. Esforço alto num e-mail simples gasta cota à toa; esforço baixo num problema difícil devolve uma resposta rasa.</p>
   <div class="em1min">
     <p class="k">Em 1 minuto</p>
     <ol>
-      <li><b>EsforêÂ§o</b> êÂ© quanto o modelo pensa antes de responder. Mais esforêÂ§o gasta mais cota.</li>
-      <li>O <b>modo rêÂ¡pido</b> entrega duas vezes mais depressa e tambêÂ©m gasta mais cota.</li>
-      <li>Ponto de partida: <b>GPT-6.1-Sol em medium</b>. Suba um botêÂ£o por vez.</li>
+      <li><b>Esforço</b> é quanto o modelo pensa antes de responder. Mais esforço gasta mais cota.</li>
+      <li>O <b>modo rápido</b> entrega duas vezes mais depressa e também gasta mais cota.</li>
+      <li>Ponto de partida: <b>GPT-6.1-Sol em medium</b>. Suba um botão por vez.</li>
     </ol>
   </div>
 </header>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>EsforêÂ§o êÂ© o tempo de rascunho do modelo</h2>
-  <p>Pergunte a uma consultora experiente "que horas êÂ© a reuniêÂ£o?" e ela responde na hora. Pergunte como reestruturar o RH de uma empresa de 80 pessoas e ela pede tempo para pensar. O esforêÂ§o êÂ© isso: o mesmo modelo, com mais ou menos rascunho antes de responder.</p>
-  <p>SêÂ£o seis degraus, com nomes em inglêÂªs: low (baixo), medium (mêÂ©dio), high (alto), xhigh (extra alto), max (mêÂ¡ximo) e ultra. O ultra, alêÂ©m de pensar o mêÂ¡ximo, divide o trabalho sozinho com <span class="gterm" data-def="ajudante que o Codex principal dispara para fazer uma parte do trabalho em paralelo.">subagentes</span> (aula 16). O GPT-6-Luna vai sêÂ³ atêÂ© max.</p>
-  <p data-ex="lojista">O Jorge abriu o seletor de esforêÂ§o, embaixo da caixa de mensagem, ao lado do modelo. O nome do botêÂ£o pode mudar entre versêÂµes.</p>
+  <h2><span class="n">1</span>Esforço é o tempo de rascunho do modelo</h2>
+  <p>Pergunte a uma consultora experiente "que horas é a reunião?" e ela responde na hora. Pergunte como reestruturar o RH de uma empresa de 80 pessoas e ela pede tempo para pensar. O esforço é isso: o mesmo modelo, com mais ou menos rascunho antes de responder.</p>
+  <p>São seis degraus, com nomes em inglês: low (baixo), medium (médio), high (alto), xhigh (extra alto), max (máximo) e ultra. O ultra, além de pensar o máximo, divide o trabalho sozinho com <span class="gterm" data-def="ajudante que o Codex principal dispara para fazer uma parte do trabalho em paralelo.">subagentes</span> (aula 16). O GPT-6-Luna vai só até max.</p>
+  <p data-ex="lojista">O Jorge abriu o seletor de esforço, embaixo da caixa de mensagem, ao lado do modelo. O nome do botão pode mudar entre versões.</p>
   <figure class="largo">
     <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Seletor de esforêÂ§o</span></div>
+      <div class="tela-top"><i></i><i></i><i></i><span>Seletor de esforço</span></div>
       <div class="janela-body">
         <div class="item doc"><span class="pin">1</span> low</div>
         <div class="item doc"><span class="pin">2</span> medium</div>
-        <div class="item doc"><span class="pin">3</span> high êÂ· xhigh</div>
+        <div class="item doc"><span class="pin">3</span> high · xhigh</div>
         <div class="item doc"><span class="pin">4</span> max</div>
         <div class="item doc"><span class="pin">5</span> ultra</div>
       </div>
     </div>
     <ol class="passos">
-      <li><span class="pin">1</span><span>Nada a descobrir: trocar "promoêÂ§ao" por "promoêÂ§êÂ£o" no catêÂ¡logo.</span></li>
-      <li><span class="pin">2</span><span>O padrêÂ£o do escritêÂ³rio: Paula escreve uma proposta com o modelo dela.</span></li>
-      <li><span class="pin">3</span><span>VêÂ¡rias etapas ou um erro difêÂ­cil: por que o estoque nêÂ£o bate com o caixa.</span></li>
-      <li><span class="pin">4</span><span>O melhor resultado possêÂ­vel: um programa de treinamento de seis meses.</span></li>
-      <li><span class="pin">5</span><span>Trabalho grande, que vale dividir: diagnêÂ³stico da loja inteira.</span></li>
+      <li><span class="pin">1</span><span>Nada a descobrir: trocar "promoçao" por "promoção" no catálogo.</span></li>
+      <li><span class="pin">2</span><span>O padrão do escritório: Paula escreve uma proposta com o modelo dela.</span></li>
+      <li><span class="pin">3</span><span>Várias etapas ou um erro difícil: por que o estoque não bate com o caixa.</span></li>
+      <li><span class="pin">4</span><span>O melhor resultado possível: um programa de treinamento de seis meses.</span></li>
+      <li><span class="pin">5</span><span>Trabalho grande, que vale dividir: diagnóstico da loja inteira.</span></li>
     </ol>
-    <figcaption>SêÂ£o seis degraus: high e xhigh dividem a linha 3. No dia a dia, vocêÂª vai usar quase sêÂ³ os trêÂªs primeiros.</figcaption>
+    <figcaption>São seis degraus: high e xhigh dividem a linha 3. No dia a dia, você vai usar quase só os três primeiros.</figcaption>
   </figure>
 </section>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Suba o esforêÂ§o sêÂ³ quando hêÂ¡ algo a descobrir</h2>
-  <p>O raciocêÂ­nio conta como saêÂ­da, o tipo de gasto mais pesado (aula 8). Cada degrau a mais êÂ© mais rascunho, e todo esse rascunho sai da sua cota, mesmo que vocêÂª nunca leia. A qualidade sobe, mas cada degrau rende menos que o anterior.</p>
-  <p>EsforêÂ§o nêÂ£o deixa um e-mail mais bonito. Ele ajuda quando existe um erro escondido, um plano com etapas ou uma decisêÂ£o com prêÂ³s e contras.</p>
-  <p data-ex="lojista">O Jorge deixou o esforêÂ§o em xhigh depois de um problema difêÂ­cil e esqueceu. No dia seguinte, usou assim para revisar placas.</p>
+  <h2><span class="n">2</span>Suba o esforço só quando há algo a descobrir</h2>
+  <p>O raciocínio conta como saída, o tipo de gasto mais pesado (aula 8). Cada degrau a mais é mais rascunho, e todo esse rascunho sai da sua cota, mesmo que você nunca leia. A qualidade sobe, mas cada degrau rende menos que o anterior.</p>
+  <p>Esforço não deixa um e-mail mais bonito. Ele ajuda quando existe um erro escondido, um plano com etapas ou uma decisão com prós e contras.</p>
+  <p data-ex="lojista">O Jorge deixou o esforço em xhigh depois de um problema difícil e esqueceu. No dia seguinte, usou assim para revisar placas.</p>
   <figure class="largo">
     <div class="lado">
-      <div class="antes"><span class="rot">EsforêÂ§o alto êÂ  toa</span><p><b>Tarefa:</b> corrigir a ortografia de 10 placas, em xhigh.</p><p><b>Resultado:</b> as mesmas correêÂ§êÂµes, mais demora e mais cota gasta.</p></div>
-      <div class="depois"><span class="rot">EsforêÂ§o pela tarefa</span><p><b>Tarefa:</b> as mesmas 10 placas, em low.</p><p><b>Resultado:</b> as mesmas correêÂ§êÂµes, rêÂ¡pido e quase sem gastar.</p></div>
-      <p class="saldo"><b>Saldo:</b> o texto final êÂ© igual; sêÂ³ o gasto mudou.</p>
+      <div class="antes"><span class="rot">Esforço alto à toa</span><p><b>Tarefa:</b> corrigir a ortografia de 10 placas, em xhigh.</p><p><b>Resultado:</b> as mesmas correções, mais demora e mais cota gasta.</p></div>
+      <div class="depois"><span class="rot">Esforço pela tarefa</span><p><b>Tarefa:</b> as mesmas 10 placas, em low.</p><p><b>Resultado:</b> as mesmas correções, rápido e quase sem gastar.</p></div>
+      <p class="saldo"><b>Saldo:</b> o texto final é igual; só o gasto mudou.</p>
     </div>
   </figure>
 </section>
 
 <section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>Modo rêÂ¡pido: mesma resposta, entregue antes</h2>
-  <p>O modo rêÂ¡pido êÂ© um botêÂ£o de ligar e desligar perto do seletor, chamado "Fast" no aplicativo; o nome pode mudar entre versêÂµes. Ele entrega duas vezes mais depressa e consome mais cota pelo mesmo trabalho. O raciocêÂ­nio êÂ© o mesmo: êÂ© como pagar a entrega expressa do mesmo produto.</p>
-  <p data-ex="consultora">Um cliente da Paula ligou pedindo um resumo da proposta enquanto esperava na linha. Ela ligou o modo rêÂ¡pido, mandou o pedido e desligou em seguida.</p>
+  <h2><span class="n">3</span>Modo rápido: mesma resposta, entregue antes</h2>
+  <p>O modo rápido é um botão de ligar e desligar perto do seletor, chamado "Fast" no aplicativo; o nome pode mudar entre versões. Ele entrega duas vezes mais depressa e consome mais cota pelo mesmo trabalho. O raciocínio é o mesmo: é como pagar a entrega expressa do mesmo produto.</p>
+  <p data-ex="consultora">Um cliente da Paula ligou pedindo um resumo da proposta enquanto esperava na linha. Ela ligou o modo rápido, mandou o pedido e desligou em seguida.</p>
   <figure class="largo">
     <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Codex êÂ· Fast ligado</span></div>
+      <div class="tela-top"><i></i><i></i><i></i><span>Codex · Fast ligado</span></div>
       <div class="tela-body">
-        <p class="msg eu"><span class="quem">VocêÂª</span>Resuma propostas/proposta-acme.md em 5 têÂ³picos curtos para eu ler ao telefone com o cliente.</p>
-        <p class="msg ia ok"><span class="quem">Codex</span>Li propostas/proposta-acme.md. Resumo em 5 têÂ³picos:
-1. Objetivo do trabalhoê¢â¬Â¦</p>
+        <p class="msg eu"><span class="quem">Você</span>Resuma propostas/proposta-acme.md em 5 tópicos curtos para eu ler ao telefone com o cliente.</p>
+        <p class="msg ia ok"><span class="quem">Codex</span>Li propostas/proposta-acme.md. Resumo em 5 tópicos:
+1. Objetivo do trabalho…</p>
       </div>
-      <p class="tela-nota bom">UrgêÂªncia real, cota folgada, modo rêÂ¡pido desligado logo depois.</p>
+      <p class="tela-nota bom">Urgência real, cota folgada, modo rápido desligado logo depois.</p>
     </div>
-    <figcaption>Vale ligar quando alguêÂ©m espera ou vocêÂª acompanha passo a passo. Deixe desligado em tarefas longas que vocêÂª sêÂ³ vai ver depois.</figcaption>
+    <figcaption>Vale ligar quando alguém espera ou você acompanha passo a passo. Deixe desligado em tarefas longas que você só vai ver depois.</figcaption>
   </figure>
-  <div class="qerr"><p><span class="k">Erro comum</span>Ligar o modo rêÂ¡pido numa urgêÂªncia e esquecer ligado o resto da semana. Criou o hêÂ¡bito de ligar? Crie tambêÂ©m o de desligar.</p></div>
+  <div class="qerr"><p><span class="k">Erro comum</span>Ligar o modo rápido numa urgência e esquecer ligado o resto da semana. Criou o hábito de ligar? Crie também o de desligar.</p></div>
   <div class="quiz" data-answer="a">
     <p class="qk">Teste-se</p>
-    <p class="q">O que o modo rêÂ¡pido muda na resposta?</p>
-    <button class="opt" data-k="a" data-fb="Isso. Compra velocidade com mais cota; o raciocêÂ­nio nêÂ£o muda.">Chega antes e gasta mais cota</button>
-    <button class="opt" data-k="b" data-fb="NêÂ£o. Quem regula quanto ele pensa êÂ© o esforêÂ§o. O modo rêÂ¡pido gasta mais, nêÂ£o menos.">Pensa menos para economizar</button>
-    <button class="opt" data-k="c" data-fb="NêÂ£o. O modelo continua o que vocêÂª escolheu; sêÂ³ a entrega acelera.">Troca para o modelo mais forte</button>
+    <p class="q">O que o modo rápido muda na resposta?</p>
+    <button class="opt" data-k="a" data-fb="Isso. Compra velocidade com mais cota; o raciocínio não muda.">Chega antes e gasta mais cota</button>
+    <button class="opt" data-k="b" data-fb="Não. Quem regula quanto ele pensa é o esforço. O modo rápido gasta mais, não menos.">Pensa menos para economizar</button>
+    <button class="opt" data-k="c" data-fb="Não. O modelo continua o que você escolheu; só a entrega acelera.">Troca para o modelo mais forte</button>
     <p class="qfb" aria-live="polite"></p>
   </div>
 </section>
 
 <section class="step" data-kind="pratica">
   <h2><span class="n">4</span>Monte uma vez a sua tabela pessoal</h2>
-  <p>Decidir modelo e esforêÂ§o a cada conversa cansa. Monte uma vez a tabela tarefa ê¢â â modelo ê¢â â esforêÂ§o e consulte. Comece tudo em GPT-6.1-Sol com medium. Veio fraco? Suba o esforêÂ§o. Ainda fraco? Troque para o Astra. Foi exagero? DesêÂ§a para o Luna ou para low.</p>
-  <p data-ex="consultora">A Paula salvou a tabela dela em paula-escritorio/tabela-modelos.md. Depois citou o arquivo no <span class="gterm" data-def="arquivo de texto na pasta do projeto com as regras da casa. O Codex lêÂª antes de cada conversa nova.">AGENTS.md</span>. Agora o Codex avisa quando um pedido parece pedir outro nêÂ­vel.</p>
+  <p>Decidir modelo e esforço a cada conversa cansa. Monte uma vez a tabela tarefa → modelo → esforço e consulte. Comece tudo em GPT-6.1-Sol com medium. Veio fraco? Suba o esforço. Ainda fraco? Troque para o Astra. Foi exagero? Desça para o Luna ou para low.</p>
+  <p data-ex="consultora">A Paula salvou a tabela dela em paula-escritorio/tabela-modelos.md. Depois citou o arquivo no <span class="gterm" data-def="arquivo de texto na pasta do projeto com as regras da casa. O Codex lê antes de cada conversa nova.">AGENTS.md</span>. Agora o Codex avisa quando um pedido parece pedir outro nível.</p>
   <figure class="largo">
     <div class="janela">
       <div class="tela-top"><i></i><i></i><i></i><span>paula-escritorio/tabela-modelos.md</span></div>
       <div class="janela-body">
-<pre><code>Tarefa                        Modelo        EsforêÂ§o
-E-mail de confirmaêÂ§êÂ£o         GPT-6-Luna    low
+<pre><code>Tarefa                        Modelo        Esforço
+E-mail de confirmação         GPT-6-Luna    low
 Proposta a partir do modelo   GPT-6.1-Sol   medium
 Post do LinkedIn              GPT-6.1-Sol   medium
 Programa de treinamento novo  GPT-6-Astra   high</code></pre>
       </div>
     </div>
-    <figcaption>A maior parte das linhas fica em Sol com medium. êâ° sinal de que a tabela estêÂ¡ econêÂ´mica.</figcaption>
+    <figcaption>A maior parte das linhas fica em Sol com medium. É sinal de que a tabela está econômica.</figcaption>
   </figure>
-  <p>Mexe com comandos? No <span class="gterm" data-def="janela de texto onde vocêÂª digita comandos para o computador. No Codex êÂ© opcional: o aplicativo faz o mesmo com cliques.">terminal</span>, dêÂ¡ para abrir uma sessêÂ£o com outro esforêÂ§o sem mudar o padrêÂ£o. O padrêÂ£o de todas fica no <span class="gterm" data-def="arquivo de preferêÂªncias do Codex, em texto, com linhas do tipo chave = valor.">config.toml</span> da aula 7.</p>
+  <p>Mexe com comandos? No <span class="gterm" data-def="janela de texto onde você digita comandos para o computador. No Codex é opcional: o aplicativo faz o mesmo com cliques.">terminal</span>, dá para abrir uma sessão com outro esforço sem mudar o padrão. O padrão de todas fica no <span class="gterm" data-def="arquivo de preferências do Codex, em texto, com linhas do tipo chave = valor.">config.toml</span> da aula 7.</p>
   <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Opcional</span></div>
 <pre><code>codex -c model_reasoning_effort="high"</code></pre>
-<p class="tela-nota">Vale sêÂ³ para esta sessêÂ£o. Ao fechar, volta o padrêÂ£o.</p></div></figure>
-  <div class="calma"><p><span class="k">Se travou aqui, êÂ© normal</span>NêÂ£o sabe que tarefas pêÂ´r na tabela? Comece com trêÂªs que vocêÂª fez esta semana. A tabela cresce com o uso; ninguêÂ©m acerta tudo na primeira.</p></div>
+<p class="tela-nota">Vale só para esta sessão. Ao fechar, volta o padrão.</p></div></figure>
+  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Não sabe que tarefas pôr na tabela? Comece com três que você fez esta semana. A tabela cresce com o uso; ninguém acerta tudo na primeira.</p></div>
 </section>
 
 <section class="practice" data-mode="tarefa">
   <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
   <h3 class="ph">Monte e salve a sua tabela</h3>
   <p class="pgoal">No computador, com o Codex aberto num projeto seu. Pronto quando o arquivo tabela-modelos.md estiver na pasta e citado no AGENTS.md. Cerca de 10 minutos.</p>
-  <p class="psafe">O Codex sêÂ³ salva depois do seu "pode salvar". NêÂ£o gostou de uma linha? PeêÂ§a a troca daquela linha antes de aprovar.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Olhe os arquivos deste projeto e liste os tipos de tarefa que eu mais faêÂ§o.
-Monte uma tabela "tarefa ê¢â â modelo ê¢â â esforêÂ§o" usando GPT-6-Luna, GPT-6.1-Sol ou GPT-6-Astra e os nêÂ­veis low, medium, high, xhigh ou max, pensando em economizar cota.
-Mostre a tabela aqui e sêÂ³ salve em tabela-modelos.md depois que eu aprovar.
+  <p class="psafe">O Codex só salva depois do seu "pode salvar". Não gostou de uma linha? Peça a troca daquela linha antes de aprovar.</p>
+  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Olhe os arquivos deste projeto e liste os tipos de tarefa que eu mais faço.
+Monte uma tabela "tarefa → modelo → esforço" usando GPT-6-Luna, GPT-6.1-Sol ou GPT-6-Astra e os níveis low, medium, high, xhigh ou max, pensando em economizar cota.
+Mostre a tabela aqui e só salve em tabela-modelos.md depois que eu aprovar.
 Depois, acrescente uma linha no AGENTS.md apontando para ela.</pre></div>
   <details class="mais"><summary>Veja duas linhas da tabela do Jorge</summary>
-    <p>Placas da promoêÂ§êÂ£o da semana ê¢â â GPT-6-Luna ê¢â â low.<br>Conferir por que estoque.csv nêÂ£o bate com o caixa ê¢â â GPT-6.1-Sol ê¢â â high.</p>
+    <p>Placas da promoção da semana → GPT-6-Luna → low.<br>Conferir por que estoque.csv não bate com o caixa → GPT-6.1-Sol → high.</p>
   </details>
   <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Cole o pedido no Codex e leia a tabela proposta. A maioria das linhas estêÂ¡ em Sol com medium?</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Ajuste o que nêÂ£o bate com a sua experiêÂªncia e responda "pode salvar".</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Abra a pasta do projeto e confira o arquivo novo. Abra tambêÂ©m o AGENTS.md, na mesma pasta (aula 2), e veja a linha nova.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="1"> <span>Cole o pedido no Codex e leia a tabela proposta. A maioria das linhas está em Sol com medium?</span></label></li>
+    <li><label><input type="checkbox" data-ptask="2"> <span>Ajuste o que não bate com a sua experiência e responda "pode salvar".</span></label></li>
+    <li><label><input type="checkbox" data-ptask="3"> <span>Abra a pasta do projeto e confira o arquivo novo. Abra também o AGENTS.md, na mesma pasta (aula 2), e veja a linha nova.</span></label></li>
   </ol>
-  <p class="pdone">VocêÂª tem agora uma tabela prêÂ³pria de modelo e esforêÂ§o, guardada onde o Codex tambêÂ©m lêÂª.</p>
+  <p class="pdone">Você tem agora uma tabela própria de modelo e esforço, guardada onde o Codex também lê.</p>
 </section>
 
 <div class="fecho">
   <div class="cola">
     <p class="k">Cola da aula</p>
-    <h3>EsforêÂ§o e modo rêÂ¡pido</h3>
+    <h3>Esforço e modo rápido</h3>
     <ol>
-      <li><span><b>EsforêÂ§o</b>low, medium, high, xhigh, max, ultra. Mais alto, mais cota.</span></li>
-      <li><span><b>Modo rêÂ¡pido</b>duas vezes mais depressa, mais cota, mesmo raciocêÂ­nio. Desligue depois.</span></li>
-      <li><span><b>Tabela</b>comece em Sol com medium e mude um botêÂ£o por vez.</span></li>
+      <li><span><b>Esforço</b>low, medium, high, xhigh, max, ultra. Mais alto, mais cota.</span></li>
+      <li><span><b>Modo rápido</b>duas vezes mais depressa, mais cota, mesmo raciocínio. Desligue depois.</span></li>
+      <li><span><b>Tabela</b>comece em Sol com medium e mude um botão por vez.</span></li>
     </ol>
   </div>
   <div class="next-action">
-    <p class="nak">Seu prêÂ³ximo passo</p>
-    <p class="na-win">VocêÂª jêÂ¡ sabe regular quanto o Codex pensa e quanto isso custa da sua cota.</p>
+    <p class="nak">Seu próximo passo</p>
+    <p class="na-win">Você já sabe regular quanto o Codex pensa e quanto isso custa da sua cota.</p>
     <p class="na-action">Nesta semana, use a tabela em cada pedido. Quando uma resposta vier fraca ou exagerada, corrija aquela linha.</p>
-    <p class="na-hook">Na prêÂ³xima aula: o Codex jêÂ¡ pensa na medida certa. Agora, quanto ele pode fazer sem perguntar a vocêÂª?</p>
+    <p class="na-hook">Na próxima aula: o Codex já pensa na medida certa. Agora, quanto ele pode fazer sem perguntar a você?</p>
   </div>
 </div>
 <details class="complementar">
-  <summary>Material complementar<small>Aprofundamento do têÂ³pico. NêÂ£o conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>Quando subir e quando nêÂ£o subir</h3>
+  <summary>Material complementar<small>Aprofundamento do tópico. Não conta no tempo da aula.</small></summary>
+  <section class="comp-sec"><h3>Quando subir e quando não subir</h3>
     <ul>
-      <li><b>Suba</b> quando a primeira resposta veio rasa, quando as etapas dependem umas das outras, quando hêÂ¡ uma conta que nêÂ£o fecha ou quando errar sai caro.</li>
-      <li><b>NêÂ£o suba</b> para formatar, traduzir ou corrigir ortografia, nem em tarefas que se repetem dezenas de vezes na semana.</li>
-      <li>Se o problema êÂ© falta de informaêÂ§êÂ£o, mais esforêÂ§o nêÂ£o resolve. O que resolve êÂ© dar o arquivo certo.</li>
+      <li><b>Suba</b> quando a primeira resposta veio rasa, quando as etapas dependem umas das outras, quando há uma conta que não fecha ou quando errar sai caro.</li>
+      <li><b>Não suba</b> para formatar, traduzir ou corrigir ortografia, nem em tarefas que se repetem dezenas de vezes na semana.</li>
+      <li>Se o problema é falta de informação, mais esforço não resolve. O que resolve é dar o arquivo certo.</li>
     </ul>
   </section>
-  <section class="comp-sec"><h3>Modelo e esforêÂ§o sêÂ£o dois botêÂµes</h3>
-    <p>Em certas tarefas, um modelo leve com esforêÂ§o alto rende mais que um forte com esforêÂ§o baixo, e êÂ s vezes gasta menos. Por isso comparaêÂ§êÂµes de modelos mostram o mesmo modelo em low, medium e high, com resultados diferentes. A combinaêÂ§êÂ£o êÂ© o que importa.</p>
+  <section class="comp-sec"><h3>Modelo e esforço são dois botões</h3>
+    <p>Em certas tarefas, um modelo leve com esforço alto rende mais que um forte com esforço baixo, e às vezes gasta menos. Por isso comparações de modelos mostram o mesmo modelo em low, medium e high, com resultados diferentes. A combinação é o que importa.</p>
   </section>
 </details>
-<nav class="lnav"><a href="#trilha">ê¢â Â trilha</a><a class="next" href="#aula-10">prêÂ³xima aula ê¢â â</a></nav>
-<p class="aula-pe">Aula 9 êÂ· Codex 18 v6 êÂ· ARCKHÉ AI</p>
+<nav class="lnav"><a href="#trilha">← trilha</a><a class="next" href="#aula-10">próxima aula →</a></nav>
+<p class="aula-pe">Aula 9 · Codex 18 v6 · ARCKHÉ AI.CLUB</p>
 </div>
 <script type="application/json" id="cards-9">
 [
-  {"front":"A resposta para um problema de vêÂ¡rias etapas veio rasa. Qual êÂ© o primeiro botêÂ£o que vocêÂª mexe?","back":"O esforêÂ§o: suba um degrau no mesmo modelo. Se ainda vier fraca, aêÂ­ troque para o modelo mais forte."},
-  {"front":"VocêÂª vai traduzir 30 descriêÂ§êÂµes curtas de produto. Vale usar max?","back":"NêÂ£o. NêÂ£o hêÂ¡ nada a descobrir; esforêÂ§o alto sêÂ³ gastaria cota. Low ou medium resolvem."},
-  {"front":"EsforêÂ§o e modo rêÂ¡pido gastam mais cota. O que cada um compra?","back":"O esforêÂ§o compra mais raciocêÂ­nio. O modo rêÂ¡pido compra velocidade, com o mesmo raciocêÂ­nio."},
-  {"front":"Uma tarefa longa vai rodar enquanto vocêÂª almoêÂ§a. Liga o modo rêÂ¡pido?","back":"NêÂ£o. NinguêÂ©m estêÂ¡ esperando; a velocidade extra sêÂ³ gastaria cota."}
+  {"front":"A resposta para um problema de várias etapas veio rasa. Qual é o primeiro botão que você mexe?","back":"O esforço: suba um degrau no mesmo modelo. Se ainda vier fraca, aí troque para o modelo mais forte."},
+  {"front":"Você vai traduzir 30 descrições curtas de produto. Vale usar max?","back":"Não. Não há nada a descobrir; esforço alto só gastaria cota. Low ou medium resolvem."},
+  {"front":"Esforço e modo rápido gastam mais cota. O que cada um compra?","back":"O esforço compra mais raciocínio. O modo rápido compra velocidade, com o mesmo raciocínio."},
+  {"front":"Uma tarefa longa vai rodar enquanto você almoça. Liga o modo rápido?","back":"Não. Ninguém está esperando; a velocidade extra só gastaria cota."}
 ]
 </script>
 </section>
