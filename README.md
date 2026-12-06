@@ -2,7 +2,7 @@
 
 # Codex 18 v6 — os 18 conceitos essenciais
 
-Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6) no formato v6 (iniciante 30+): 18 aulas de ~15 minutos, cada uma com uma cena ilustrada e um visual real em cada passo, para quem nunca usou o Codex e não programa. Projetos, AGENTS.md, o ciclo do agente, /goal, local × nuvem, worktrees, a pasta .codex, modelos, esforço, permissões, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz.
+Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/) no formato v6 (iniciante 30+): 18 aulas de ~15 minutos, cada uma com uma cena ilustrada e um visual real em cada passo, para quem nunca usou o Codex e não programa. Projetos, AGENTS.md, o ciclo do agente, /goal, local × nuvem, worktrees, a pasta .codex, modelos, esforço, permissões, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz.
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-curso-codex-18-v6/
 
